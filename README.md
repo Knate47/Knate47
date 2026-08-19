@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:11998e,100:38ef7d&height=8&section=header" width="100%"/>
 
-# Greetings! I'm [Kyle Nathan Marinduque](https://portfolio.kylenathan474747.workers.dev/resume.pdf) 👋
+# Greetings! I'm [Kyle Nathan Marinduque](https://portfolio.kylenathan474747.workers.dev) 👋
 
 **Software Developer**
 
@@ -10,7 +10,7 @@ I am an enthusiast interested in projects and employment in the technology secto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kyle-nathan-marinduque)
 
-- 🌐 My portfolio: [https://portfolio.kylenathan474747.workers.dev](https://portfolio.kylenathan474747.workers.dev/resume.pdf)
+- 🌐 My portfolio: [https://portfolio.kylenathan474747.workers.dev](https://portfolio.kylenathan474747.workers.dev)
 
 ## 💫 About Me
 
