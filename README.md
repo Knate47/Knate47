@@ -14,7 +14,7 @@ I am an enthusiast interested in projects and employment in the technology secto
 
 ## 💫 About Me
 
-- 📚 Currently learning **React, TypeScript, .NET, and C#**
+- 📚 Currently learning **React, TypeScript, NodeJS, .NET, and C#**
 - 🕹️ I am a gaming enthusiast
 - 🌱 Open to learning new technologies and expanding my skillset
 
