@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:11998e,100:38ef7d&height=8&section=header" width="100%"/>
 
-# Greetings! I'm [Kyle Nathan Marinduque](https://portfolio.kylenathan474747.workers.dev) 👋
+
+# Greetings! I'm [Kyle Nathan Marinduque](https://portfolio.kylenathan474747.workers.dev)
 
 **Software Developer**
 
