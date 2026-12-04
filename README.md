@@ -1,6 +1,6 @@
 
 
-# Greetings! I'm [Kyle Nathan Marinduque](https://portfolio.kylenathan474747.workers.dev)
+# Greetings! I'm [Kyle Nathan Marinduque](https://kyle-nathan-marinduque.vercel.app/)
 
 **Software Developer**
 
@@ -10,11 +10,11 @@ I am an enthusiast interested in projects and employment in the technology secto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kyle-nathan-marinduque)
 
-- 🌐 My portfolio: [https://portfolio.kylenathan474747.workers.dev](https://portfolio.kylenathan474747.workers.dev)
+- 🌐 My portfolio: [https://kyle-nathan-marinduque.vercel.app/](https://kyle-nathan-marinduque.vercel.app/)
 
 ## 💫 About Me
 
-- 📚 Currently learning **React, TypeScript, NodeJS, .NET, and C#**
+- 📚 Currently learning **React, TypeScript, NodeJS, MongoDB, .NET, and C#**
 - 🕹️ I am a gaming enthusiast
 - 🌱 Open to learning new technologies and expanding my skillset
 
