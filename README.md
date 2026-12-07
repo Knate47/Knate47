@@ -1,6 +1,6 @@
 
 
-# Greetings! I'm [Kyle Nathan Marinduque](https://kyle-nathan-marinduque.vercel.app/)
+# G'day, mate! I'm [Kyle Nathan Marinduque](https://kyle-nathan-marinduque.vercel.app/)
 
 **Software Developer**
 
