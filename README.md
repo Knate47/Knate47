@@ -2,7 +2,7 @@
 
 # G'day, mate! I'm [Kyle Nathan Marinduque](https://kyle-nathan-marinduque.vercel.app/)
 
-**Software Developer**
+**Full Stack Software Engineer** 
 
 I am an enthusiast interested in projects and employment in the technology sector, primarily in web development, software engineering, and game development.
 
